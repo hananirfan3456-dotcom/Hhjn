@@ -1,0 +1,6 @@
+{
+  "name": "LBW Hawk",
+  "description": "Camera-based indoor cricket LBW tracker with Hawk-Eye ball tracking, Law 36 rule checks, and instant out alarm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

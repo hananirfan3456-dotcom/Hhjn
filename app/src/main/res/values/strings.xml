@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">LBW Hawk</string>
+    <string name="tab_live">Live</string>
+    <string name="tab_drs">DRS</string>
+    <string name="tab_setup">Setup</string>
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_desc">Allow camera access to watch the ball, track bounce &amp; leg impact, and trigger the instant OUT alarm.</string>
+    <string name="camera_permission_grant">Enable Camera</string>
+    <string name="verdict_out">OUT! LBW</string>
+    <string name="verdict_not_out">NOT OUT</string>
+    <string name="verdict_umpires_call">UMPIRE\'S CALL</string>
+    <string name="stop_alarm">STOP ALARM</string>
+    <string name="test_alarm">TEST ALARM</string>
+</resources>
